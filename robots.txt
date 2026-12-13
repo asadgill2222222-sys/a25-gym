@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://a25-gym.vercel.app/sitemap.xml
